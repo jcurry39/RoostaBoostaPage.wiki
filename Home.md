@@ -21,7 +21,7 @@ RoostaBoosta™ fucntions as an alarm clock that displays the weather to the use
 
 # Technical Overview
 
-PCB Schematic
+PCB Schematic, which contains all the required pin connections.
 
 ![Schematic](https://user-images.githubusercontent.com/94014563/235785103-63d5ec5e-4542-47a8-97de-d0ed59df846a.png)
 
