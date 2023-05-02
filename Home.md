@@ -201,6 +201,6 @@ Primary components used are:
 Schematics and a breakout PCB are designed in [KiCAD](https://www.kicad.org/), which is free and open-source.
 
 # Future Work
-Work on optimization to have less delay between each user command.
-Advanced alarm settings, such as setting recurring alarms and changing the snooze length.
-A wrapper phone application for the bluetooth functionality would allow users to change the alarm time and connect to wifi more easily. 
+-Work on optimization to have less delay between each user command.
+-Advanced alarm settings, such as setting recurring alarms and changing the snooze length.
+-A wrapper phone application for the bluetooth functionality would allow users to change the alarm time and connect to wifi more easily. 
