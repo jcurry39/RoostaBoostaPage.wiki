@@ -23,7 +23,7 @@ During setup, the user connects to the bluetooth module of the device, and sends
 
 # Technical Overview
 
-PCB Schematic, which contains all the required pin connections.
+RoostaBoosta™ is built on a PCB, with the following Schematic, which contains all the required pin connections.
 
 ![Schematic](https://user-images.githubusercontent.com/94014563/235785103-63d5ec5e-4542-47a8-97de-d0ed59df846a.png)
 
