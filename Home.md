@@ -13,7 +13,7 @@ Matthew Shakula, and
 Azad Al Kiki
 
 # Usage Overview
-RoostaBoosta™ fucntions as an alarm clock that displays the weather to the user on the alarm. During setup, the user connects to the bluetooth module of the device, and sends the connect command. The module then responds with a list of all nearby access points, and promts the user to respond with the SSID of the perfered network. The user then gives the password, and then the device connects to the network. Then, once the user inputs the location, the device displays the current time on the LCD, and will show the local weather on a push button input. The user can then input in a 4 digit alarm time in 24 hr time (hhmm) via the bluetooth connection. When the alarm triggers, the device will get the local weather, then play a rooster sound to wake the user. The user can then either wave their hand in front of the sonar device to snooze the alarm, or push a button to permanently turn off the alarm. Once the alarm is off, the LCD displays the weather infomation, and the speaker reads it to the user. The device then returns to displaying the time until the user sets antoher alarm.
+RoostaBoosta™ functions as an alarm clock that displays the weather to the user on the alarm. During setup, the user connects to the bluetooth module of the device, and sends the connect command. The module then responds with a list of all nearby access points, and prompts the user to respond with the SSID of the preferred network. The user then gives the password, and then the device connects to the network. Then, once the user inputs the location, the device displays the current time on the LCD, and will show the local weather on a push button input. The user can then input in a 4 digit alarm time in 24 hr time (hhmm) via the bluetooth connection. When the alarm triggers, the device will get the local weather, then play a rooster sound to wake the user. The user can then either wave their hand in front of the sonar device to snooze the alarm, or push a button to permanently turn off the alarm. Once the alarm is off, the LCD displays the weather information, and the speaker reads it to the user. The device then returns to displaying the time until the user sets another alarm.
 
 ## Usage Video
 
@@ -96,7 +96,7 @@ main()
 ```
 
 
-This code that plays the weather annoucment from the sd card. play_file(char* filename) handles playing each indiviudal files. read_number(int num) interprets a number and plays the realated sounds.
+This code that plays the weather announcement from the sd card. play_file(char* filename) handles playing each individual files. read_number(int num) interprets a number and plays the related sounds.
 
 ```c++
 void
@@ -170,7 +170,7 @@ play_audio(weather_data* data)
 ```
 
 
-This is the structure that contains all the data about the weather. It is populated by the networking fuctions, and used by the LCD and audio playing fuction.
+This is the structure that contains all the data about the weather. It is populated by the networking functions, and used by the LCD and audio playing function.
 
 ```c++
 struct weather_data
@@ -199,3 +199,8 @@ Primary components used are:
 - [SparkFun TPA2005D1 Amp](https://www.sparkfun.com/products/11044)
 
 Schematics and a breakout PCB are designed in [KiCAD](https://www.kicad.org/), which is free and open-source.
+
+# Future Work
+Advanced alarm settings, such as setting recurring alarms and changing the snooze length.
+
+A wrapper phone application for the bluetooth functionality would allow users to change the alarm time and connect to wifi more easily. 
