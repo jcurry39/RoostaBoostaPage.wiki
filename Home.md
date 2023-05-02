@@ -32,7 +32,7 @@ PCB Design
 ## Code Examples
 Here a a few examples of the code. The full source code can be found [here](https://github.com/mshakula/RoostaBoosta).
 
-Main Method: 
+Main: 
 
 ```c++
 int
